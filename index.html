@@ -1,301 +1,39 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="auto">
-
+<!-- HOME — hand-written. Hugo copies this file verbatim; nothing here is templated. -->
+<html lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.166.0"><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>Boalq&#39;s HQ</title>
-
-<meta name="description" content="">
-<meta name="author" content="">
-<link rel="canonical" href="https://boalq.github.io/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://boalq.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://boalq.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://boalq.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://boalq.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://boalq.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://boalq.github.io/index.xml" title="rss">
-<link rel="alternate" hreflang="en" href="https://boalq.github.io/">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-                color-scheme: dark;
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .toc {
-                background: var(--entry);
-            }
-        }
-
-    </style>
-</noscript>
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.querySelector("html").dataset.theme = 'dark';
-    } else if (localStorage.getItem("pref-theme") === "light") {
-       document.querySelector("html").dataset.theme = 'light';
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.querySelector("html").dataset.theme = 'dark';
-    } else {
-        document.querySelector("html").dataset.theme = 'light';
-    }
-
-</script><meta property="og:url" content="https://boalq.github.io/">
-  <meta property="og:site_name" content="Boalq&#39;s HQ">
-  <meta property="og:title" content="Boalq&#39;s HQ">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="website">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Boalq&#39;s HQ">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Boalq's HQ",
-  "url": "https://boalq.github.io/",
-  "description": "",
-  "logo": "https://boalq.github.io/favicon.ico",
-  "sameAs": [
-      "https://github.com/Boalq/"
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boalq's HQ</title>
+  <meta name="description" content="Boran — Go, DevOps and cloud. One project a week, written up every time.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-<body class="list" id="top">
-    <header class="header">
-    <nav class="header-nav">
-        <div class="logo">
-            <a href="https://boalq.github.io/" accesskey="h" title="Boalq&#39;s HQ (Alt + H)">Boalq&#39;s HQ</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
-                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
+<body>
+  <nav class="site-nav" style="position:absolute; top:0; left:0; right:0; z-index:2;">
+    <a class="site-logo" href="/">Boalq's HQ</a>
+    <ul>
+      <li><a href="posts/">Blog</a></li>
+      <li><a href="projects/">Projects</a></li>
+      <li><a href="about/">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="wide">
+    <section class="home">
+      <canvas id="scene"></canvas>
+      <div class="overlay">
+        <p class="kicker">Berlin · Student</p>
+        <h1>Boalq</h1>
+        <p class="statement">Learning <em>Go, DevOps and Cloud</em> with practical Projects and 
+            real effort.</p>
+        <div class="cta">
+          <a href="posts/">cd ~/blog</a>
+          <a href="projects/">cd ~/projects</a>
         </div>
-        <ul id="menu" class="menu">
-            <li>
-                <a href="https://boalq.github.io/posts/" title="Blog">
-                    <span>Blog</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main"> 
-<article class="first-entry home-info">
-    <header class="entry-header">
-        <h1>Welcome to Boalq&rsquo;s HQ 👋</h1>
-    </header>
-    <div class="entry-content md-content">
-        
-        <p>This is my (a.k.a. Boalq, a.k.a. Boran) personal headquarters. I post configs, workflows, scripts, adventures&hellip; honestly, just about anything here. If you are a Employer: PLEASE PLEASE LET ME IN PLEASE</p>
-
-    </div>
-    <footer class="entry-footer">
-        <div class="social-icons" >
-    <a href="https://github.com/Boalq/" target="_blank" rel="noopener noreferrer me"
-        title="Github">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-    stroke-linecap="round" stroke-linejoin="round">
-    <path
-        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-    </path>
-</svg>
-    </a>
-</div>
-
-    </footer>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Recap of the first week learning go
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>So I finished the first week of my Go &#43; Backend Ultralearning Project and, to be completely honest, it was not smooth sailing. I’m starting off with Go and here is what I have learned.
-Day 1 A plan which sounds good in theory != Useful in practice So my original plan was to:
-Step Focus What 1 Recall Anki reviews 2 Concepts Read the book materials 3 Procedures Work on a project 4 Facts Capture facts to Anki 5 Log Reflection and TLDR This plan had a lot of flaws, which are not that obvious when you are planning. For example:
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-10-04 15:34:10 +0200 CEST'>October 4, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to Recap of the first week learning go" href="https://boalq.github.io/posts/go-backend_ultralearning_week1/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">My Ultralearning Project Go &#43; Backend
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>I know, I know… I already have a post where I talked about a Go roadmap, but I fell into a rabbit hole of learning.
-AND I FOUND THE ULTRALEARNING BOOK.
-I really fell in love with the idea and decided to embark on this journey on my own. That also meant changing my “roadmap”, because it is more of a project now and about learning a bunch of practices &amp; methods of an “Ultralearner”. So basically, how to be really intense in short amounts of time, and thus get really impressive results.
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-09-27 20:00:10 +0200 CEST'>September 27, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to My Ultralearning Project Go &#43; Backend" href="https://boalq.github.io/posts/go_ultra_learning/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">My Roadmap for learning Go
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>So I’ve tried out a bunch of different programming languages since my interest in programming sparked, and I couldn’t really tell which I liked the most. I really liked the simplicity of Python, but hated its syntax. I really liked the syntax of C/C&#43;&#43; and its low-level power, but hated the linking &amp; CMake. I mean, I have tried Go and liked it very much, but just stopped with Go for no exact reason…
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-09-20 21:34:10 +0200 CEST'>September 20, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to My Roadmap for learning Go" href="https://boalq.github.io/posts/go_roadmap/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">Posting workflow with hugo, github and Obsidian
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>So I wanted to start a blog page… As everyone does, I first searched on Google “post blog ultra fast github free”. I stumbled on Hugo and really loved the variety of themes one could install, etc.
-The Setup itself was not quite hard: Setting up 2 repos: A repo where you would draft and demo your page A .github.io repo where it would actually be deployed Creating a new Hugo project in the draft repo and choosing a theme Setting up a submodule pub that would refer to the github.io repo and deploying the final build with hugo -t theme -d pub OK, we got the really basic Hugo-GitHub setup, now how do we make it more quirky with Obsidian? Since Hugo and literally any other blog posting framework use .md, I decided to use my beloved tool Obsidian, which I’ve used for 1&#43; years for high school, uni, and personal learning.
-...</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2026-09-09 12:04:17 +0200 CEST'>September 9, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to Posting workflow with hugo, github and Obsidian" href="https://boalq.github.io/posts/my-workflow/"></a>
-</article>
-    </main>
-    
-<footer class="footer">
-        <span>&copy; 2026 <a href="https://boalq.github.io/">Boalq&#39;s HQ</a></span> · 
-
-    
-    
-    <span>
-        Powered by
-        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
-        <polyline points="17 11 12 6 7 11"></polyline>
-        <polyline points="17 18 12 13 7 18"></polyline>
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu');
-    if (menu) {
-        
-        const scrollPosition = localStorage.getItem("menu-scroll-position");
-        if (scrollPosition) {
-            menu.scrollLeft = parseInt(scrollPosition, 10);
-        }
-        
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        const html = document.querySelector("html");
-        if (html.dataset.theme === "dark") {
-            html.dataset.theme = 'light';
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            html.dataset.theme = 'dark';
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/home.js"></script>
 </body>
-
 </html>

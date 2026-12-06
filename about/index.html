@@ -1,268 +1,162 @@
 <!DOCTYPE html>
-<html lang="en" dir="auto" data-theme="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>About Me | Boalq&#39;s HQ</title>
-<meta name="keywords" content="">
-<meta name="description" content="This is me
-Yo I&rsquo;m Boran">
-<meta name="author" content="">
-<link rel="canonical" href="https://boalq.github.io/about/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://boalq.github.io/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://boalq.github.io/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://boalq.github.io/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://boalq.github.io/apple-touch-icon.png">
-<link rel="mask-icon" href="https://boalq.github.io/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="https://boalq.github.io/about/">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-                color-scheme: dark;
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .toc {
-                background: var(--entry);
-            }
-        }
-
-    </style>
-</noscript>
-<script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.querySelector("html").dataset.theme = 'dark';
-    } else if (localStorage.getItem("pref-theme") === "light") {
-       document.querySelector("html").dataset.theme = 'light';
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.querySelector("html").dataset.theme = 'dark';
-    } else {
-        document.querySelector("html").dataset.theme = 'light';
-    }
-
-</script><meta property="og:url" content="https://boalq.github.io/about/">
-  <meta property="og:site_name" content="Boalq&#39;s HQ">
-  <meta property="og:title" content="About Me">
-  <meta property="og:description" content="This is me Yo I’m Boran">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="article">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="About Me">
-  <meta name="twitter:description" content="This is me Yo I’m Boran">
-
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position":  1 ,
-      "name": "About Me",
-      "item": "https://boalq.github.io/about/"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "About Me",
-  "name": "About Me",
-  "description": "This is me Yo I\u0026rsquo;m Boran\n",
-  "keywords": [
-    
-  ],
-  "articleBody": "This is me Yo I’m Boran\n",
-  "wordCount" : "6",
-  "inLanguage": "en",
-  "datePublished": "0001-01-01T00:00:00Z",
-  "dateModified": "0001-01-01T00:00:00Z",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://boalq.github.io/about/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Boalq's HQ",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://boalq.github.io/favicon.ico"
-    }
-  }
-}
-</script>
+<!-- ABOUT — hand-written, no Hugo. CV layout: hero → quick facts → two columns (sidebar + main).
+     Sections marked ADD below need your own data; they are comments, so nothing shows until filled in.
+     The king is built in js/about.js. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Boalq's HQ</title>
+  <meta name="description" content="Boran — self-taught developer in Berlin learning Go, DevOps and cloud. Projects, writing and contact.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
 </head>
-<body id="top">
-    <header class="header">
-    <nav class="header-nav">
-        <div class="logo">
-            <a href="https://boalq.github.io/" accesskey="h" title="Boalq&#39;s HQ (Alt + H)">Boalq&#39;s HQ</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
-                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu" class="menu">
-            <li>
-                <a href="https://boalq.github.io/posts/" title="Blog">
-                    <span>Blog</span>
-                </a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main class="main">
-
-<article class="post-single">
-  <header class="post-header">
-    
-    <h1 class="post-title entry-hint-parent">
-      About Me
-    </h1>
-    <div class="post-meta">
-
-
-
-</div>
-  </header> 
-  <div class="post-content md-content"><h2 id="this-is-me">This is me<a hidden class="anchor" aria-hidden="true" href="#this-is-me">#</a></h2>
-<p>Yo I&rsquo;m Boran</p>
-
-
-  </div>
-
-  <footer class="post-footer">
-    <ul class="post-tags">
+<body>
+  <nav class="site-nav wide">
+    <a class="site-logo" href="/">Boalq's HQ</a>
+    <ul>
+      <li><a href="../posts/">Blog</a></li>
+      <li><a href="../projects/">Projects</a></li>
+      <li><a href="../about/">About</a></li>
     </ul>
+  </nav>
+
+  <main class="wide">
+    <header class="about-hero wrap">
+      <div>
+        <p class="kicker">About · CV</p>
+        <h1>Boran</h1>
+        <p class="pull">Aspiring developer in Berlin, learning <em>Cloud</em> & <em>DevOps</em></p>
+        <div class="hero-actions">
+          <a class="btn accent" href="../projects/">See projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="king-wrap">
+        <canvas id="king"></canvas>
+      </div>
+    </header>
+
+    <section class="wrap facts" aria-label="Quick facts">
+      <div class="fact">
+        <p class="fact-label">Based in</p>
+        <p class="fact-value">Berlin</p>
+        <p class="fact-note">Germany</p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Learning</p>
+        <p class="fact-value">CI/CD</p>
+        <p class="fact-note">Docker, Kubernetes, AWS</p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Direction</p>
+        <p class="fact-value">DevOps</p>
+        <p class="fact-note">Cloud and Infrastructure</p>
+      </div>
+      <div class="fact">
+        <p class="fact-label">Looking for</p>
+        <p class="fact-value">Werkstudent</p>
+        <p class="fact-note">Or Praktikum position</p>
+      </div>
+    </section>
+
+    <div class="wrap cv">
+      <aside class="cv-side">
+        <section class="side-block" aria-label="Skills">
+          <h2>Skills</h2>
+          <div class="skill-group">
+            <h3>Programming languages</h3>
+            <div class="chips">
+              <span class="chip">go</span>
+              <span class="chip">python</span>
+              <!-- ADD: other languages you actually use, same chip markup -->
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <div class="chips">
+              <span class="chip">linux</span><span class="chip">opencode</span><span class="chip">github</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Concepts</h3>
+            <div class="chips">
+              <span class="chip">OOP</span><span class="chip">OS</span><span class="chip">cli</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Methods</h3>
+            <div class="chips">
+              <span class="chip">Delibrate Practice</span><span class="chip">Agile Development</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Soft skills</h3>
+            <div class="chips">
+              <span class="chip">self-directed learning</span><span class="chip">honesty</span>
+            </div>
+          </div>
+          <!-- ADD: skill levels only if you can back them with a project link -->
+        </section>
+
+        <!-- ADD: Languages (list each with a level, e.g. "English — C1") -->
+        <section class="side-block" aria-label="Languages">
+            <h2>Languages</h2>
+          <div class="skill-group">
+            <h3>English (B2) & German (C1)</h3>
+          </div>
+        </section>
+      </aside>
+
+      <div class="cv-main">
+        <section class="cv-section">
+          <h2><span>01</span>Profile</h2>
+          <p>I'm Boran, a computer engineering student at HTW Berlin. I taught myself to code
+             and I'm building my backend skills in Go.
+             I'm working toward DevOps and cloud: building things, then running them.</p>
+        </section>
+
+        <!-- ADD: Experience. One entry per role: dates, role, company, two bullets with outcomes.
+             Use the .cv-entry markup from the Projects section below. -->
+
+        <section class="cv-section">
+          <h2><span>02</span>Projects</h2>
+          <article class="cv-entry">
+            <p class="cv-date">Coming soon</p>
+            <div>
+              <h3><a href="../projects/placeholder/">Project 01</a></h3>
+              <p>Placeholder. The first project will be described here once it's real.</p>
+            </div>
+          </article>
+        </section>
+        <section class="cv-section">
+          <h2><span>03</span>Education</h2>
+          <article class="cv-entry">
+            <p class="cv-date">Current</p>
+            <div>
+              <h3>Computer Engineering</h3>
+              <p>HTW Berlin, University of Applied Sciences</p>
+              <!-- ADD: expected graduation date, and anything relevant (grades, thesis) -->
+            </div>
+          </article>
+        </section>
+
+        <section class="cv-section" id="contact">
+          <h2><span>04</span>Contact</h2>
+          <p>If you are interested in my work, I would love to hear any feedback.</p>
+          <div class="contact">
+            <a class="btn accent" href="mailto:halitboranelbi@gmail.com">halitboranelbi@gmail.com</a>
+            <a class="btn" href="https://github.com/Boalq/" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer wide">
+    <p>Built by hand. <a href="../posts/index.xml">RSS</a></p>
   </footer>
-</article>
-    </main>
-    
-<footer class="footer">
-        <span>&copy; 2026 <a href="https://boalq.github.io/">Boalq&#39;s HQ</a></span> · 
 
-    
-    
-    <span>
-        Powered by
-        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
-        <polyline points="17 11 12 6 7 11"></polyline>
-        <polyline points="17 18 12 13 7 18"></polyline>
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu');
-    if (menu) {
-        
-        const scrollPosition = localStorage.getItem("menu-scroll-position");
-        if (scrollPosition) {
-            menu.scrollLeft = parseInt(scrollPosition, 10);
-        }
-        
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        const html = document.querySelector("html");
-        if (html.dataset.theme === "dark") {
-            html.dataset.theme = 'light';
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            html.dataset.theme = 'dark';
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
+  <script type="module" src="../js/about.js"></script>
 </body>
-
 </html>
