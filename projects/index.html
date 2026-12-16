@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projects // boalq</title>
+  <meta name="description" content="Projects by Halit Boran Elbi (Boalq) — Libfinale and Worker-Colony.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../">~/boalq</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primaryNav">menu</button>
+      <nav class="site-nav" id="primaryNav" data-nav-menu aria-label="Primary Navigation">
+        <a href="../">home</a>
+        <a href="./" class="is-active">projects</a>
+        <a href="../about/">about</a>
+        <a href="../contact/">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="projects-heading">
+      <span class="prompt">$ ls -la ./projects</span>
+      <h1 class="page-title" id="projects-heading">Projects</h1>
+      <p class="lead">
+        Select any project card to view its architecture, concurrency model, and CI pipeline showcase.
+      </p>
+    </section>
+
+    <section class="section" aria-label="Project directory">
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <span class="filter-bar__label">--filter=</span>
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">all (2)</button>
+        <button class="filter-btn" type="button" data-filter="go" aria-pressed="false">go (2)</button>
+        <button class="filter-btn" type="button" data-filter="devops" aria-pressed="false">devops (1)</button>
+      </div>
+
+      <div class="grid-2">
+        <!-- 01: Libfinale (Book / Database Stack Pixel Art) -->
+        <a class="card card--interactive project-card project-card--link" href="libfinale/" data-project-card data-tags="go devops">
+          <div class="project-card__art" aria-hidden="true">
+            <svg class="pixel-svg pixel-book" viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg">
+              <!-- Sparkles -->
+              <g class="book-sparkle-a" fill="#f9e2af">
+                <rect x="2" y="3" width="1" height="1" />
+                <rect x="21" y="2" width="1" height="1" />
+              </g>
+              <g class="book-sparkle-b" fill="#fcecc9">
+                <rect x="20" y="16" width="1" height="1" />
+              </g>
+              <!-- Outer Book Cover -->
+              <g fill="#f9e2af">
+                <rect x="4" y="4" width="16" height="12" />
+                <rect x="3" y="5" width="1" height="10" />
+                <rect x="20" y="5" width="1" height="10" />
+                <rect x="11" y="16" width="2" height="1" />
+              </g>
+              <!-- Open Cream Pages -->
+              <g fill="#fcecc9">
+                <rect x="5" y="5" width="6" height="9" />
+                <rect x="13" y="5" width="6" height="9" />
+              </g>
+              <!-- Center Spine & Bottom Shadow -->
+              <g fill="#c9b074">
+                <rect x="11" y="5" width="2" height="10" />
+                <rect x="5" y="14" width="6" height="1" />
+                <rect x="13" y="14" width="6" height="1" />
+                <!-- Page text lines -->
+                <rect x="6" y="7" width="4" height="1" />
+                <rect x="6" y="9" width="4" height="1" />
+                <rect x="6" y="11" width="3" height="1" />
+                <rect x="14" y="7" width="4" height="1" />
+                <rect x="14" y="9" width="4" height="1" />
+                <rect x="14" y="11" width="3" height="1" />
+              </g>
+              <!-- Bookmark ribbon -->
+              <g fill="#a6e3a1">
+                <rect x="15" y="3" width="2" height="3" />
+              </g>
+            </svg>
+
+<pre class="project-card__ascii"> _    ___  ___  ___  ___  _  _    _    _    ___
+| |  |_ _|| _ )| __||_ _|| \| |  /_\  | |  | __|
+| |__ | | | _ \| _|  | | | .` | / _ \ | |__| _|
+|____|___||___/|_|  |___||_|\_|/_/ \_\|____|___|</pre>
+          </div>
+
+          <div class="project-card__meta">
+            <span>01 · feb 2023</span>
+            <span class="tag tag--green">completed</span>
+          </div>
+          <h2 class="project-card__title">Libfinale</h2>
+          <p class="project-card__sub">Book Management Application</p>
+          <p class="project-card__desc">
+            A Go application for managing books through simple API endpoints, connected to PostgreSQL and containerized as two services with Docker Compose.
+          </p>
+
+          <div class="project-card__foot">
+            <div class="tag-row">
+              <span class="tag">Go</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">CI/CD</span>
+            </div>
+            <div class="project-card__links">
+              <span class="project-card__cta">open showcase →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- 02: Worker-Colony (Animated Pixel Bee) -->
+        <a class="card card--interactive project-card project-card--link" href="worker-colony/" data-project-card data-tags="go">
+          <div class="project-card__art" aria-hidden="true">
+            <svg class="pixel-svg pixel-bee" viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg">
+              <!-- Wings Frame 1 (Up) -->
+              <g class="bee-wing-1" fill="#fcecc9">
+                <rect x="8" y="3" width="3" height="2" />
+                <rect x="7" y="4" width="4" height="2" />
+                <rect x="9" y="6" width="2" height="1" />
+                <rect x="13" y="3" width="3" height="2" />
+                <rect x="13" y="4" width="4" height="2" />
+                <rect x="13" y="6" width="2" height="1" />
+              </g>
+              <!-- Wings Frame 2 (Out) -->
+              <g class="bee-wing-2" fill="#fcecc9">
+                <rect x="6" y="5" width="3" height="2" />
+                <rect x="8" y="6" width="3" height="2" />
+                <rect x="15" y="5" width="3" height="2" />
+                <rect x="13" y="6" width="3" height="2" />
+              </g>
+              <!-- Antennae -->
+              <g fill="#f9e2af">
+                <rect x="5" y="7" width="1" height="2" />
+                <rect x="7" y="7" width="1" height="2" />
+              </g>
+              <!-- Bee Body -->
+              <g fill="#f9e2af">
+                <rect x="6" y="9" width="11" height="6" />
+                <rect x="5" y="10" width="1" height="4" />
+                <rect x="17" y="10" width="1" height="4" />
+              </g>
+              <!-- Stripes -->
+              <g fill="#0a0b10">
+                <rect x="10" y="9" width="2" height="6" />
+                <rect x="14" y="9" width="2" height="6" />
+                <!-- Eye -->
+                <rect x="6" y="11" width="1" height="2" />
+              </g>
+              <!-- Stinger & Belly Shade -->
+              <g fill="#c9b074">
+                <rect x="18" y="11" width="2" height="2" />
+                <rect x="7" y="14" width="9" height="1" />
+              </g>
+            </svg>
+
+<pre class="project-card__ascii project-card__ascii--stacked">__      __ ___  ___  _  _  ___  ___
+\ \ /\ / // _ \| _ \| |/ /| __|| _ \
+ \ V  V / | | ||   /| ' &lt; | _| |   /
+  \_/\_/  \___/|_|_\|_|\_\|___||_|_\
+  ___  ___  _    ___  _  _  _  _
+ / __|/ _ \| |  / _ \| \| || || |
+| (__ | | || |__| | || .` | \_, |
+ \___|\___/|____\___/|_|\_| |__/ </pre>
+          </div>
+
+          <div class="project-card__meta">
+            <span>02 · may 2022</span>
+            <span class="tag tag--green">completed</span>
+          </div>
+          <h2 class="project-card__title">Worker-Colony</h2>
+          <p class="project-card__sub">Concurrent Worker Pool</p>
+          <p class="project-card__desc">
+            A Go worker pool that handles mock tasks concurrently, with a configurable number of worker "bees" processing requests sent through an API endpoint.
+          </p>
+
+          <div class="project-card__foot">
+            <div class="tag-row">
+              <span class="tag">Go</span>
+              <span class="tag">Worker Pool</span>
+              <span class="tag">Concurrency</span>
+              <span class="tag">API Endpoint</span>
+            </div>
+            <div class="project-card__links">
+              <span class="project-card__cta">open showcase →</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>halit boran elbi · berlin</span>
+      <nav class="site-footer__links" aria-label="Footer Links">
+        <a href="https://github.com/boalq" target="_blank" rel="noopener">github ↗</a>
+        <a href="https://x.com/Boalq_" target="_blank" rel="noopener">x ↗</a>
+        <a href="mailto:halitboranelbi@gmail.com">email ↗</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

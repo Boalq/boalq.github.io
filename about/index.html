@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>about // boalq</title>
+  <meta name="description" content="About Halit Boran Elbi (Boalq) — Computer Engineering student at HTW Berlin, skills, languages, and education.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../">~/boalq</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primaryNav">menu</button>
+      <nav class="site-nav" id="primaryNav" data-nav-menu aria-label="Primary Navigation">
+        <a href="../">home</a>
+        <a href="../projects/">projects</a>
+        <a href="./" class="is-active">about</a>
+        <a href="../contact/">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- About Bio + Floating Pixel Cat -->
+    <section class="about-hero" aria-labelledby="about-heading">
+      <div class="about-prose">
+        <span class="prompt">$ cat ./about.md</span>
+        <h1 class="page-title" id="about-heading">About Me</h1>
+        <p>
+          I'm Halit Boran Elbi (Boran / Boalq), a Computer Engineering (<em>Technische Informatik</em>) student at HTW Berlin in my 3rd semester.
+        </p>
+        <p>
+          I spend my time between Go code, Linux terminals, Docker Compose files, and CI pipelines — pairing university systems coursework with a self-directed curriculum in DevOps &amp; Cloud shared in public.
+        </p>
+        <p>
+          I enjoy pulling systems apart to understand how they run under the hood and gravitate toward clean, understandable tools: Go for backends and concurrency, Linux with Python &amp; Bash for everyday work, Docker Compose for reproducible setups, and GitHub Actions for CI. Outside of code: reading, good games, and sharing what I build out in the open.
+        </p>
+      </div>
+
+      <div class="about-mascot" aria-hidden="true">
+        <svg class="pixel-svg pixel-bat pixel-bat--lg" viewBox="0 0 24 18" xmlns="http://www.w3.org/2000/svg">
+          <g fill="#fcecc9" opacity="0.75">
+            <rect x="2" y="2" width="1" height="1" />
+            <rect x="21" y="3" width="1" height="1" />
+            <rect x="19" y="15" width="1" height="1" />
+          </g>
+          <g fill="#f9e2af">
+            <rect x="9" y="4" width="1" height="2" />
+            <rect x="14" y="4" width="1" height="2" />
+            <rect x="9" y="6" width="6" height="4" />
+            <rect x="10" y="10" width="4" height="3" />
+            <rect x="11" y="13" width="2" height="1" />
+          </g>
+          <g fill="#c9b074">
+            <rect x="10" y="11" width="4" height="1" />
+            <rect x="11" y="12" width="2" height="1" />
+          </g>
+          <g fill="#0a0b10">
+            <rect x="10" y="7" width="1" height="2" />
+            <rect x="13" y="7" width="1" height="2" />
+          </g>
+          <g fill="#fff4d6">
+            <rect x="10" y="7" width="1" height="1" />
+            <rect x="13" y="7" width="1" height="1" />
+          </g>
+          <g class="bat-frame-1">
+            <g fill="#f9e2af">
+              <rect x="4" y="4" width="2" height="2" />
+              <rect x="6" y="5" width="2" height="3" />
+              <rect x="8" y="7" width="1" height="3" />
+              <rect x="3" y="6" width="2" height="3" />
+              <rect x="5" y="8" width="2" height="2" />
+              <rect x="18" y="4" width="2" height="2" />
+              <rect x="16" y="5" width="2" height="3" />
+              <rect x="15" y="7" width="1" height="3" />
+              <rect x="19" y="6" width="2" height="3" />
+              <rect x="17" y="8" width="2" height="2" />
+            </g>
+            <g fill="#fcecc9">
+              <rect x="2" y="5" width="1" height="2" />
+              <rect x="21" y="5" width="1" height="2" />
+            </g>
+          </g>
+          <g class="bat-frame-2">
+            <g fill="#f9e2af">
+              <rect x="7" y="8" width="2" height="3" />
+              <rect x="5" y="9" width="2" height="3" />
+              <rect x="3" y="10" width="2" height="3" />
+              <rect x="2" y="12" width="1" height="2" />
+              <rect x="15" y="8" width="2" height="3" />
+              <rect x="17" y="9" width="2" height="3" />
+              <rect x="19" y="10" width="2" height="3" />
+              <rect x="21" y="12" width="1" height="2" />
+            </g>
+            <g fill="#fcecc9">
+              <rect x="4" y="13" width="1" height="1" />
+              <rect x="19" y="13" width="1" height="1" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Skills & Technologies -->
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <h2 class="section-title" id="skills-heading">
+          <span class="section-title__prompt">$</span> skills &amp; technologies
+        </h2>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3 class="skill-card__title">Programming Languages</h3>
+          <div class="tag-row">
+            <span class="tag">Go (Golang)</span>
+            <span class="tag">Python</span>
+            <span class="tag">Bash</span>
+            <span class="tag">C / C++</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="skill-card__title">Technologies</h3>
+          <div class="tag-row">
+            <span class="tag">Linux</span>
+            <span class="tag">Docker &amp; Compose</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Make</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3 class="skill-card__title">Tools</h3>
+          <div class="tag-row">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Opencode</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section class="section" aria-labelledby="education-heading">
+      <div class="section-header">
+        <h2 class="section-title" id="education-heading">
+          <span class="section-title__prompt">$</span> education
+        </h2>
+      </div>
+
+      <div class="timeline__item">
+        <div class="timeline__rail">
+          <div class="timeline__badge">2026</div>
+        </div>
+        <article class="card">
+          <h3 class="timeline__role">B.Sc. Computer Engineering (Technische Informatik)</h3>
+          <p class="timeline__org">Hochschule für Technik und Wirtschaft (HTW) Berlin</p>
+          <p class="timeline__meta">Apr 2026 – Present · 3rd Semester · Berlin, Germany</p>
+          <p class="timeline__notes">
+            Pairing university systems coursework with a self-directed curriculum in Go, Linux, Docker, and Cloud/DevOps, while learning in public.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Spoken Languages & Interests -->
+    <section class="section" aria-label="Spoken languages and interests">
+      <div class="grid-2">
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">
+              <span class="section-title__prompt">$</span> locale
+            </h2>
+          </div>
+          <div class="card">
+            <div class="kv-list">
+              <div class="kv-list__row">
+                <span>German</span>
+                <span class="kv-list__val">C1–C2</span>
+              </div>
+              <div class="kv-list__row">
+                <span>English</span>
+                <span class="kv-list__val">B2</span>
+              </div>
+              <div class="kv-list__row">
+                <span>French</span>
+                <span class="kv-list__val">A2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">
+              <span class="section-title__prompt">$</span> interests
+            </h2>
+          </div>
+          <div class="card">
+            <div class="tag-row">
+              <span class="tag tag--sapphire">DevOps &amp; Cloud</span>
+              <span class="tag tag--sapphire">Modern Programming Languages</span>
+              <span class="tag tag--sapphire">AI &amp; Tooling</span>
+              <span class="tag tag--sapphire">Self-Directed Curriculum</span>
+              <span class="tag tag--sapphire">Learning in Public</span>
+              <span class="tag tag--sapphire">Reading</span>
+              <span class="tag tag--sapphire">Games</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>halit boran elbi · berlin</span>
+      <nav class="site-footer__links" aria-label="Footer Links">
+        <a href="https://github.com/boalq" target="_blank" rel="noopener">github ↗</a>
+        <a href="https://x.com/Boalq_" target="_blank" rel="noopener">x ↗</a>
+        <a href="mailto:halitboranelbi@gmail.com">email ↗</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

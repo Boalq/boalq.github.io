@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>worker-colony // boalq</title>
+  <meta name="description" content="Worker-Colony — Concurrent Go worker pool where N configurable worker bees process tasks sent through an HTTP API.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../../">~/boalq</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primaryNav">menu</button>
+      <nav class="site-nav" id="primaryNav" data-nav-menu aria-label="Primary Navigation">
+        <a href="../../">home</a>
+        <a href="../" class="is-active">projects</a>
+        <a href="../../about/">about</a>
+        <a href="../../contact/">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">← projects</a>
+      <span>/</span>
+      <span>worker-colony</span>
+    </nav>
+
+    <section aria-labelledby="colony-heading">
+      <div class="case-header">
+        <div>
+          <span class="prompt">02 · may 2022 · completed</span>
+          <h1 class="page-title" id="colony-heading">Worker-Colony</h1>
+          <p class="lead">
+            A Go worker pool that handles mock tasks concurrently, with a configurable number of worker "bees" processing requests sent through an API endpoint.
+          </p>
+        </div>
+        <div class="case-header__aside">
+          <svg class="pixel-svg pixel-bee" viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g class="bee-wing-1" fill="#fcecc9">
+              <rect x="8" y="3" width="3" height="2" />
+              <rect x="7" y="4" width="4" height="2" />
+              <rect x="9" y="6" width="2" height="1" />
+              <rect x="13" y="3" width="3" height="2" />
+              <rect x="13" y="4" width="4" height="2" />
+              <rect x="13" y="6" width="2" height="1" />
+            </g>
+            <g class="bee-wing-2" fill="#fcecc9">
+              <rect x="6" y="5" width="3" height="2" />
+              <rect x="8" y="6" width="3" height="2" />
+              <rect x="15" y="5" width="3" height="2" />
+              <rect x="13" y="6" width="3" height="2" />
+            </g>
+            <g fill="#f9e2af">
+              <rect x="5" y="7" width="1" height="2" />
+              <rect x="7" y="7" width="1" height="2" />
+            </g>
+            <g fill="#f9e2af">
+              <rect x="6" y="9" width="11" height="6" />
+              <rect x="5" y="10" width="1" height="4" />
+              <rect x="17" y="10" width="1" height="4" />
+            </g>
+            <g fill="#0a0b10">
+              <rect x="10" y="9" width="2" height="6" />
+              <rect x="14" y="9" width="2" height="6" />
+              <rect x="6" y="11" width="1" height="2" />
+            </g>
+            <g fill="#c9b074">
+              <rect x="18" y="11" width="2" height="2" />
+              <rect x="7" y="14" width="9" height="1" />
+            </g>
+          </svg>
+          <a class="btn btn--primary" href="https://github.com/Boalq/worker-colony" target="_blank" rel="noopener">github repo ↗</a>
+        </div>
+      </div>
+
+      <div class="tag-row" style="margin-top: 1.15rem;">
+        <span class="tag">Go</span>
+        <span class="tag">Worker Pool</span>
+        <span class="tag">API Endpoint</span>
+        <span class="tag">Concurrency</span>
+      </div>
+    </section>
+
+    <section class="section grid-2" aria-label="Concurrency model and execution trace">
+      <div>
+        <p class="block-label"># concurrency schematic (N worker bees)</p>
+<pre class="ascii-diagram" aria-label="Worker pool concurrency diagram">+----------------------------------------+
+|          <span class="hl-mauve">[ HTTP POST /tasks ]</span>          |
+|    concurrent mock task requests       |
++----------------------------------------+
+                    |
+                    v
++----------------------------------------+
+|          <span class="hl-sapphire">[ GO JOB CHANNEL ]</span>            |
+|   bounded queue · decouples ingest     |
++----------------------------------------+
+          /         |         \
+         v          v          v
+   +----------+ +----------+ +----------+
+   | <span class="hl-green">BEE #1</span>   | | <span class="hl-green">BEE #2</span>   | | <span class="hl-green">BEE #N</span>   |
+   |goroutine | |goroutine | |goroutine |
+   +----------+ +----------+ +----------+</pre>
+      </div>
+
+      <div>
+        <p class="block-label"># stdout trace</p>
+<pre class="ascii-diagram" aria-label="Sample stdout trace"><span class="hl-muted">$ go run ./cmd/colony --bees=8</span>
+<span class="hl-mauve">[init]</span>  colony started with N=8 worker bees
+<span class="hl-sapphire">[api]</span>   POST /tasks -&gt; 16 concurrent jobs queued
+[bee-1] processing task #01 ...
+[bee-2] processing task #02 ...
+[bee-4] processing task #03 ...
+<span class="hl-green">[bee-1] task #01 finished ✓</span>
+<span class="hl-green">[bee-2] task #02 finished ✓</span>
+<span class="hl-green">[bee-4] task #03 finished ✓</span></pre>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="colony-highlights-heading">
+      <div class="section-header">
+        <h2 class="section-title" id="colony-highlights-heading">
+          <span class="section-title__prompt">$</span> highlights
+        </h2>
+      </div>
+      <ul class="prose-list">
+        <li><strong>Bounded Goroutine Pool:</strong> Caps active concurrent workers at a configurable <code>N</code> instead of spawning unbounded goroutines.</li>
+        <li><strong>Channel-Driven Fan-Out:</strong> Worker "bees" pull jobs safely from a shared Go channel.</li>
+        <li><strong>Predictable Under Burst Traffic:</strong> Decouples HTTP ingestion (<code>POST /tasks</code>) from background task execution.</li>
+      </ul>
+    </section>
+
+    <nav class="pager" aria-label="Project navigation">
+      <a class="btn" href="../libfinale/">← prev: libfinale</a>
+      <a class="btn btn--primary" href="../">projects →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>halit boran elbi · berlin</span>
+      <nav class="site-footer__links" aria-label="Footer Links">
+        <a href="https://github.com/boalq" target="_blank" rel="noopener">github ↗</a>
+        <a href="https://x.com/Boalq_" target="_blank" rel="noopener">x ↗</a>
+        <a href="mailto:halitboranelbi@gmail.com">email ↗</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

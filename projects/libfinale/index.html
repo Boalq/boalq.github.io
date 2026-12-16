@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>libfinale // boalq</title>
+  <meta name="description" content="Libfinale — Go book management application with PostgreSQL, Docker Compose, and GitHub Actions CI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-brand" href="../../">~/boalq</a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primaryNav">menu</button>
+      <nav class="site-nav" id="primaryNav" data-nav-menu aria-label="Primary Navigation">
+        <a href="../../">home</a>
+        <a href="../" class="is-active">projects</a>
+        <a href="../../about/">about</a>
+        <a href="../../contact/">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../">← projects</a>
+      <span>/</span>
+      <span>libfinale</span>
+    </nav>
+
+    <section aria-labelledby="libfinale-heading">
+      <div class="case-header">
+        <div>
+          <span class="prompt">01 · feb 2023 · completed</span>
+          <h1 class="page-title" id="libfinale-heading">Libfinale</h1>
+          <p class="lead">
+            A Go application for managing books through simple API endpoints, connected to PostgreSQL and containerized as two services with Docker Compose.
+          </p>
+        </div>
+        <div class="case-header__aside">
+          <svg class="pixel-svg pixel-book" viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g class="book-sparkle-a" fill="#f9e2af">
+              <rect x="2" y="3" width="1" height="1" />
+              <rect x="21" y="2" width="1" height="1" />
+            </g>
+            <g class="book-sparkle-b" fill="#fcecc9">
+              <rect x="20" y="16" width="1" height="1" />
+            </g>
+            <g fill="#f9e2af">
+              <rect x="4" y="4" width="16" height="12" />
+              <rect x="3" y="5" width="1" height="10" />
+              <rect x="20" y="5" width="1" height="10" />
+              <rect x="11" y="16" width="2" height="1" />
+            </g>
+            <g fill="#fcecc9">
+              <rect x="5" y="5" width="6" height="9" />
+              <rect x="13" y="5" width="6" height="9" />
+            </g>
+            <g fill="#c9b074">
+              <rect x="11" y="5" width="2" height="10" />
+              <rect x="5" y="14" width="6" height="1" />
+              <rect x="13" y="14" width="6" height="1" />
+              <rect x="6" y="7" width="4" height="1" />
+              <rect x="6" y="9" width="4" height="1" />
+              <rect x="6" y="11" width="3" height="1" />
+              <rect x="14" y="7" width="4" height="1" />
+              <rect x="14" y="9" width="4" height="1" />
+              <rect x="14" y="11" width="3" height="1" />
+            </g>
+            <g fill="#a6e3a1">
+              <rect x="15" y="3" width="2" height="3" />
+            </g>
+          </svg>
+          <a class="btn btn--primary" href="https://github.com/Boalq/libfinale" target="_blank" rel="noopener">github repo ↗</a>
+        </div>
+      </div>
+
+      <div class="tag-row" style="margin-top: 1.15rem;">
+        <span class="tag">Go</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Docker Compose</span>
+        <span class="tag">GitHub Actions</span>
+        <span class="tag">CI/CD</span>
+      </div>
+    </section>
+
+    <section class="section grid-2" aria-label="Architecture and CI pipeline">
+      <div>
+        <p class="block-label"># docker-compose.yml (2 services)</p>
+<pre class="ascii-diagram" aria-label="Docker Compose 2-service stack diagram">+----------------------------------------+
+|           <span class="hl-mauve">[ HTTP CLIENT ]</span>              |
+|     REST / JSON book API requests      |
++----------------------------------------+
+                   |  ^
+                   v  |
++----------------------------------------+
+|      <span class="hl-sapphire">[ SERVICE 01 // GO API ]</span>          |
+|  HTTP handlers · routing · SQL queries |
+|  port: :8080                           |
++----------------------------------------+
+                   |  ^
+                   v  |
++----------------------------------------+
+|    <span class="hl-green">[ SERVICE 02 // POSTGRESQL ]</span>        |
+|  persistent book storage · volume      |
+|  port: :5432                           |
++----------------------------------------+</pre>
+      </div>
+
+      <div>
+        <p class="block-label"># .github/workflows/ci.yml</p>
+        <div class="ci-list">
+          <div class="ci-item">
+            <div>
+              <div>01 // Unit Tests</div>
+              <div class="ci-item__cmd"><code>go test ./...</code></div>
+            </div>
+            <span class="ci-item__status">PASS ✓</span>
+          </div>
+          <div class="ci-item">
+            <div>
+              <div>02 // Docker Build</div>
+              <div class="ci-item__cmd"><code>docker compose build</code></div>
+            </div>
+            <span class="ci-item__status">PASS ✓</span>
+          </div>
+          <div class="ci-item">
+            <div>
+              <div>03 // End-to-End API ↔ Postgres</div>
+              <div class="ci-item__cmd">HTTP requests against live DB container</div>
+            </div>
+            <span class="ci-item__status">PASS ✓</span>
+          </div>
+          <div class="ci-item">
+            <div>
+              <div>04 // Data Persistence</div>
+              <div class="ci-item__cmd">Volume &amp; state verification across runs</div>
+            </div>
+            <span class="ci-item__status">PASS ✓</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="highlights-heading">
+      <div class="section-header">
+        <h2 class="section-title" id="highlights-heading">
+          <span class="section-title__prompt">$</span> highlights
+        </h2>
+      </div>
+      <ul class="prose-list">
+        <li><strong>Go REST API:</strong> Clean HTTP endpoints for creating, querying, and managing book entries.</li>
+        <li><strong>Reproducible Compose Stack:</strong> Containerized the Go service alongside PostgreSQL as a 2-service Docker Compose setup.</li>
+        <li><strong>Automated Verification:</strong> GitHub Actions CI pipeline covering unit tests, container builds, end-to-end API ↔ Postgres checks, and data persistence tests.</li>
+      </ul>
+    </section>
+
+    <nav class="pager" aria-label="Project navigation">
+      <a class="btn" href="../">← projects</a>
+      <a class="btn btn--primary" href="../worker-colony/">next: worker-colony →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>halit boran elbi · berlin</span>
+      <nav class="site-footer__links" aria-label="Footer Links">
+        <a href="https://github.com/boalq" target="_blank" rel="noopener">github ↗</a>
+        <a href="https://x.com/Boalq_" target="_blank" rel="noopener">x ↗</a>
+        <a href="mailto:halitboranelbi@gmail.com">email ↗</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
