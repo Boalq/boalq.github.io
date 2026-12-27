@@ -35,7 +35,7 @@
     <section aria-labelledby="libfinale-heading">
       <div class="case-header">
         <div>
-          <span class="prompt">01 · feb 2023 · completed</span>
+          <span class="prompt">01 · oct 2026 – present</span>
           <h1 class="page-title" id="libfinale-heading">Libfinale</h1>
           <p class="lead">
             A Go application for managing books through simple API endpoints, connected to PostgreSQL and containerized as two services with Docker Compose.
@@ -90,7 +90,7 @@
 
     <section class="section grid-2" aria-label="Architecture and CI pipeline">
       <div>
-        <p class="block-label"># docker-compose.yml (2 services)</p>
+        <p class="block-label"># compose.yml (2 services)</p>
 <pre class="ascii-diagram" aria-label="Docker Compose 2-service stack diagram">+----------------------------------------+
 |           <span class="hl-mauve">[ HTTP CLIENT ]</span>              |
 |     REST / JSON book API requests      |
@@ -100,7 +100,7 @@
 +----------------------------------------+
 |      <span class="hl-sapphire">[ SERVICE 01 // GO API ]</span>          |
 |  HTTP handlers · routing · SQL queries |
-|  port: :8080                           |
+|  port: :4040                           |
 +----------------------------------------+
                    |  ^
                    v  |
@@ -112,33 +112,33 @@
       </div>
 
       <div>
-        <p class="block-label"># .github/workflows/ci.yml</p>
+        <p class="block-label"># .github/workflows/</p>
         <div class="ci-list">
           <div class="ci-item">
             <div>
-              <div>01 // Unit Tests</div>
-              <div class="ci-item__cmd"><code>go test ./...</code></div>
+              <div>01 // Code Quality</div>
+              <div class="ci-item__cmd"><code>go vet · go test -race · staticcheck</code></div>
             </div>
             <span class="ci-item__status">PASS ✓</span>
           </div>
           <div class="ci-item">
             <div>
-              <div>02 // Docker Build</div>
-              <div class="ci-item__cmd"><code>docker compose build</code></div>
+              <div>02 // Go Build</div>
+              <div class="ci-item__cmd"><code>go build ./...</code></div>
             </div>
             <span class="ci-item__status">PASS ✓</span>
           </div>
           <div class="ci-item">
             <div>
               <div>03 // End-to-End API ↔ Postgres</div>
-              <div class="ci-item__cmd">HTTP requests against live DB container</div>
+              <div class="ci-item__cmd">Docker Compose + CRUD curl checks</div>
             </div>
             <span class="ci-item__status">PASS ✓</span>
           </div>
           <div class="ci-item">
             <div>
-              <div>04 // Data Persistence</div>
-              <div class="ci-item__cmd">Volume &amp; state verification across runs</div>
+              <div>04 // Security Analysis</div>
+              <div class="ci-item__cmd">CodeQL scan (Go &amp; Actions)</div>
             </div>
             <span class="ci-item__status">PASS ✓</span>
           </div>
@@ -155,7 +155,7 @@
       <ul class="prose-list">
         <li><strong>Go REST API:</strong> Clean HTTP endpoints for creating, querying, and managing book entries.</li>
         <li><strong>Reproducible Compose Stack:</strong> Containerized the Go service alongside PostgreSQL as a 2-service Docker Compose setup.</li>
-        <li><strong>Automated Verification:</strong> GitHub Actions CI pipeline covering unit tests, container builds, end-to-end API ↔ Postgres checks, and data persistence tests.</li>
+        <li><strong>Automated Verification:</strong> GitHub Actions workflows covering <code>go vet</code>, <code>staticcheck</code>, build checks, CodeQL security scanning, and end-to-end Docker Compose CRUD tests.</li>
       </ul>
     </section>
 
